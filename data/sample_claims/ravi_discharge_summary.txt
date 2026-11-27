@@ -1,0 +1,7 @@
+CITY CARE HOSPITAL - DISCHARGE SUMMARY
+Patient Name: Ravi Kumar
+Diagnosis: Acute appendicitis
+Procedure: Appendectomy
+Admission Date: 2026-11-25
+Discharge Date: 2026-11-27
+Clinical course: Patient underwent appendectomy and was discharged in stable condition.

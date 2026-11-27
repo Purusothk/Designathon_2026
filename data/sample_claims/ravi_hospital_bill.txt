@@ -1,0 +1,10 @@
+CITY CARE HOSPITAL
+Patient Name: Ravi Kumar
+Policy Number: POL-DEMO-1001
+Diagnosis: Acute appendicitis
+Itemised Hospital Bill
+Room rent 6500
+CBC 1800
+Surgeon fee 18000
+ECG 700
+Grand Total: 86500

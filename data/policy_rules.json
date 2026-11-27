@@ -1,0 +1,61 @@
+{
+  "sum_insured_default": 500000,
+  "initial_waiting_days": 30,
+  "specific_waiting": [
+    {
+      "condition": "hernia",
+      "months": 24,
+      "clause_id": "Clause 5.2"
+    },
+    {
+      "condition": "cataract",
+      "months": 24,
+      "clause_id": "Clause 5.2"
+    },
+    {
+      "condition": "joint replacement",
+      "months": 24,
+      "clause_id": "Clause 5.2"
+    }
+  ],
+  "exclusions": [
+    {
+      "keywords": [
+        "cosmetic",
+        "aesthetic surgery",
+        "weight loss surgery"
+      ],
+      "clause_id": "Clause 6.1"
+    }
+  ],
+  "room_rent_pct": 1,
+  "icu_rent_pct": 2,
+  "disease_sublimits": [
+    {
+      "procedure_code": "CATARACT",
+      "max_amount": 40000,
+      "clause_id": "Clause 7.1"
+    }
+  ],
+  "copay": {
+    "age_above": 60,
+    "pct": 10,
+    "clause_id": "Clause 8.1"
+  },
+  "non_payable_items": [
+    {
+      "keywords": [
+        "gloves",
+        "admission kit",
+        "attendant charges"
+      ],
+      "clause_id": "Annexure A"
+    }
+  ],
+  "network_hospitals": [
+    "City Care Hospital",
+    "Metro Hospital",
+    "Apollo Hospitals",
+    "Fortis Hospital"
+  ]
+}

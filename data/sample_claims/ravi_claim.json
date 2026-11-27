@@ -1,0 +1,28 @@
+{
+  "patient_name": "Ravi Kumar",
+  "policy_number": "POL-DEMO-1001",
+  "diagnosis": "Acute appendicitis",
+  "procedure": "Appendectomy",
+  "sum_insured": 500000,
+  "total_bill": 86500,
+  "room_rent_per_day": 6500,
+  "line_items": [
+    {
+      "description": "Room rent",
+      "amount": 6500
+    },
+    {
+      "description": "CBC",
+      "amount": 1800
+    },
+    {
+      "description": "Surgeon fee",
+      "amount": 18000
+    }
+  ],
+  "documents_expected": [
+    "bill",
+    "discharge_summary",
+    "policy"
+  ]
+}

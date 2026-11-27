@@ -1,0 +1,5 @@
+DEMO POLICY SCHEDULE
+Policy Number: POL-DEMO-1001
+Sum Insured: INR 500000
+Network Hospital: City Care Hospital
+Please refer to the demo policy wording for clauses and illustrative conditions.
